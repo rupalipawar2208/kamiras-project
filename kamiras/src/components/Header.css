@@ -1,0 +1,48 @@
+.header {
+  width: auto;
+  background-color: #5fe6e6;
+  padding: 40px 0;
+  /* position: relative; */
+  text-align: center;
+}
+
+/* Center logo section */
+.center-section {
+  display: flex;
+  /* flex-direction: column; */
+  align-items: center;
+}
+
+.logo {
+  font-size: 48px;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+/* Nav links */
+.nav-links {
+  margin-top: 12px;
+  font-size: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  margin: 0 10px;
+}
+
+/* Icons right side */
+.icons {
+  position: absolute;
+  right: 10px;
+  top: 45px;
+  display: flex;
+  gap: 50px;
+}
+
+.icon-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
